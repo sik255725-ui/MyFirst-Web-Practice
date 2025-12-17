@@ -1,0 +1,18 @@
+*{
+    height: 60px;
+    background-color: black;
+    color:white;
+    size: 25px;
+}
+#Amazon{
+    color: yellow;
+    
+}
+button{
+    background-color: yellow;
+
+}
+a{
+    margin-right: 200px;
+    text-decoration: none;
+}
